@@ -1778,6 +1778,50 @@ footer a:hover {
   color: #22d3ee
 }
 
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px
+}
+
+.social-links a {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 50%;
+  color: #dce5f0;
+  transition: color .2s, border-color .2s, transform .2s, background .2s
+}
+
+.social-links a:hover {
+  color: #22d3ee;
+  border-color: rgba(34, 211, 238, .55);
+  background: rgba(34, 211, 238, .08);
+  transform: translateY(-3px)
+}
+
+.social-links svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor
+}
+
+.footer-links a:not(.back-top) {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 800
+}
+
 .mobile-menu {
   background: rgba(12, 16, 25, .97);
   backdrop-filter: blur(16px);
